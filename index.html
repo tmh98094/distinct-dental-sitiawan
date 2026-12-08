@@ -8,10 +8,36 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Antic+Didone&family=Lato:wght@300;400;700&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="home">
+  <!-- Choreographed Luxury Obsidian Preloader -->
+  <div class="preloader" id="site-preloader" aria-hidden="true">
+    <div class="preloader__center">
+      <svg class="preloader__mark" viewBox="0 0 60 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="8.5" y="1" width="47.5" height="7.6" fill="currentColor"/>
+        <path class="mark-stroke" d="M14.5 25.5 L9.5 44 C7.7 50.8 12.2 55.8 19.5 55.8 L52.2 55.8" stroke="currentColor" stroke-width="7.6" stroke-linecap="butt" stroke-linejoin="round"/>
+        <path class="mark-stroke" d="M52.2 16.5 L52.2 91 C52.2 96.2 46.3 98.6 42.7 94.6 L29.8 79.8 C27.5 77.2 23.6 77.4 21.6 80.2 L3.4 109.6" stroke="currentColor" stroke-width="7.6" stroke-linecap="butt" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <div class="preloader__mask">
+          <div class="preloader__title">DISTINCT DENTAL</div>
+        </div>
+        <div class="preloader__mask">
+          <div class="preloader__sub">SITIAWAN · 植牙与隐形矫正中心</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="preloader__footer">
+      <div class="preloader__rail">
+        <div class="preloader__fill" id="preloader-fill"></div>
+      </div>
+      <span class="preloader__count" id="preloader-count">00%</span>
+    </div>
+  </div>
+
   <div id="site-chrome-top"></div>
 
   <main id="top">
@@ -57,7 +83,7 @@
       </div>
     </section>
 
-    <!-- 2. Clinicians Preview (Travertine Panel linking to team.html) -->
+    <!-- 2. Asymmetric Staggered Clinicians Spread (Travertine Panel) -->
     <section class="travertine-band" id="clinicians">
       <div class="travertine-panel">
         <div class="section-split-head">
@@ -94,8 +120,8 @@
           </div>
         </div>
 
-        <div class="team-grid">
-          <article class="clinician-card">
+        <div class="team-stagger">
+          <article class="clinician-card team-stagger__item--lead">
             <a href="team.html#dr-beh" class="clinician-portrait">
               <img src="img/dr-beh.jpg" alt="Portrait of Dr. Beh Ming Mee, Principal Dental Surgeon at Distinct Dental Sitiawan" width="768" height="1024">
             </a>
@@ -111,15 +137,16 @@
             </div>
           </article>
 
-          <article class="clinician-card">
+          <article class="clinician-card team-stagger__item--mid">
+            <p class="clinician-caption-note" data-zh="温和细致 · Restorative &amp; Preventive">Restorative &amp; Preventive</p>
             <a href="team.html#dr-florence" class="clinician-portrait">
               <img src="img/dr-florence.jpg" alt="Portrait of Dr. Florence Sow Yik En, Dental Surgeon at Distinct Dental Sitiawan" width="768" height="1024">
             </a>
             <div class="clinician-meta">
               <span class="clinician-role" data-zh="主治牙医 · 前马来西亚卫生部 (MOH) 牙科医生">Dental Surgeon · Former MOH Malaysia</span>
               <h3 class="clinician-name">Dr. Florence Sow Yik En</h3>
-              <p class="clinician-focus" data-zh="修复与预防牙科 · 树脂贴面 · 精细补牙与超声波洁牙">
-                Restorative &amp; Preventive Dentistry · Composite Veneers · Fillings &amp; Scaling
+              <p class="clinician-focus" data-zh="复合树脂贴面 · 精细补牙与超声波洁牙">
+                Composite Veneers · Precision Fillings &amp; Scaling
               </p>
               <a href="team.html#dr-florence" class="clinician-trigger">
                 <span data-zh="查看医生履历">Read clinician profile</span> &rarr;
@@ -127,15 +154,15 @@
             </div>
           </article>
 
-          <article class="clinician-card">
+          <article class="clinician-card team-stagger__item--end">
             <a href="team.html#dr-husna" class="clinician-portrait">
               <img src="img/dr-husna.jpg" alt="Portrait of Dr. Husna, Dental Surgeon at Distinct Dental Sitiawan" width="768" height="1024">
             </a>
             <div class="clinician-meta">
               <span class="clinician-role" data-zh="主治牙医 · 温和家庭与儿童牙科">Dental Surgeon · Gentle Family Care</span>
               <h3 class="clinician-name">Dr. Husna</h3>
-              <p class="clinician-focus" data-zh="儿童及家庭口腔检查 · 微创无痛智慧牙拔除 · 牙齿美白">
-                Pediatric &amp; Family Check-ups · Painless Wisdom Tooth Surgery · Whitening
+              <p class="clinician-focus" data-zh="儿童口腔检查 · 微创智慧牙拔除 · 美白">
+                Kids’ Check-ups · Painless Wisdom Tooth Surgery
               </p>
               <a href="team.html#dr-husna" class="clinician-trigger">
                 <span data-zh="查看医生履历">Read clinician profile</span> &rarr;
@@ -146,14 +173,14 @@
       </div>
     </section>
 
-    <!-- 3. Signature Treatments — 6 Vertical Lookbook Strips linking to dedicated pages -->
+    <!-- 3. Signature Treatments — Staggered Architectural Lookbook Staircase -->
     <section class="section-dark" id="treatments">
       <div class="container">
         <div class="treatments-head">
           <div>
             <h2 class="section-heading" data-zh="定制化牙科诊疗，从了解您的需求开始。">Signature treatments, planned individually.</h2>
-            <p class="section-intro prose-cap" data-zh="进入任意专科页面，深入了解我们的数字化精准流程、临床细节、真实患者疑问与透明方案。">
-              Explore any discipline below for dedicated treatment guides, step-by-step clinical workflows, comparison tables, and consultation booking.
+            <p class="section-intro prose-cap" data-zh="滑动或点击下方任意专科影像，进入详细的数字化诊疗流程、方案对比与疑问解答。">
+              Hover any vertical editorial column below or select a discipline to open its dedicated treatment guide and clinical journey.
             </p>
           </div>
           <a href="treatments.html" class="btn-split">
@@ -164,12 +191,12 @@
           </a>
         </div>
 
-        <div class="lookbook-grid">
+        <div class="lookbook-grid lookbook-grid--staggered">
           <a href="implants.html" class="lookbook-slice">
             <img class="lookbook-slice__img" src="img/tx-implant.jpg" alt="Precision titanium dental implant and sculpted ceramic crown on travertine plinth" width="768" height="1024">
             <span class="lookbook-slice__scrim" aria-hidden="true"></span>
             <span class="lookbook-slice__content">
-              <span class="lookbook-slice__tag" data-zh="口腔修复">Restorative</span>
+              <span class="lookbook-slice__tag">01 · <span data-zh="口腔修复">Restorative</span></span>
               <span class="lookbook-slice__title" data-zh="数字化植牙 &amp; All-on-X">Digital Implants &amp; All-on-X</span>
               <span class="lookbook-slice__desc" data-zh="结合 3D CBCT 导引的单颗植牙与全口固定重建。">CBCT-guided single implants and full-arch fixed restorations.</span>
               <span class="lookbook-slice__cta" data-zh="查看植牙专科 &rarr;">View Implant Guide &rarr;</span>
@@ -180,7 +207,7 @@
             <img class="lookbook-slice__img" src="img/tx-aligner.jpg" alt="Crystal-clear transparent orthodontic aligner" width="768" height="1024">
             <span class="lookbook-slice__scrim" aria-hidden="true"></span>
             <span class="lookbook-slice__content">
-              <span class="lookbook-slice__tag" data-zh="牙齿矫正">Orthodontics</span>
+              <span class="lookbook-slice__tag">02 · <span data-zh="牙齿矫正">Orthodontics</span></span>
               <span class="lookbook-slice__title" data-zh="隐形矫正 &amp; 定制绑牙">Clear Aligners &amp; Braces</span>
               <span class="lookbook-slice__desc" data-zh="3D 口扫精准规划透明隐形牙套与全家定制矫正。">Discreet aligners and customized family braces mapped in 3D.</span>
               <span class="lookbook-slice__cta" data-zh="查看矫正专科 &rarr;">View Aligner Guide &rarr;</span>
@@ -191,7 +218,7 @@
             <img class="lookbook-slice__img" src="img/tx-veneers.jpg" alt="Confident Malaysian woman with natural crafted porcelain veneer smile" width="768" height="1024">
             <span class="lookbook-slice__scrim" aria-hidden="true"></span>
             <span class="lookbook-slice__content">
-              <span class="lookbook-slice__tag" data-zh="微笑美学">Aesthetics</span>
+              <span class="lookbook-slice__tag">03 · <span data-zh="微笑美学">Aesthetics</span></span>
               <span class="lookbook-slice__title" data-zh="全瓷与复合树脂贴面">Porcelain &amp; Composite Veneers</span>
               <span class="lookbook-slice__desc" data-zh="量身定制贴合脸型比例的自然洁白齿面美学。">Natural tooth proportions tailored to your facial harmony.</span>
               <span class="lookbook-slice__cta" data-zh="查看贴面项目 &rarr;">View Cosmetic Care &rarr;</span>
@@ -202,7 +229,7 @@
             <img class="lookbook-slice__img" src="img/tx-whitening.jpg" alt="Smiling Malaysian man following professional low-sensitivity teeth whitening" width="768" height="1024">
             <span class="lookbook-slice__scrim" aria-hidden="true"></span>
             <span class="lookbook-slice__content">
-              <span class="lookbook-slice__tag" data-zh="亮白护理">Brightening</span>
+              <span class="lookbook-slice__tag">04 · <span data-zh="亮白护理">Brightening</span></span>
               <span class="lookbook-slice__title" data-zh="专业牙齿美白">Teeth Whitening</span>
               <span class="lookbook-slice__desc" data-zh="温和低敏感诊室美白护理，均匀提亮自然齿色。">Clinical brightening designed for comfort and even natural tone.</span>
               <span class="lookbook-slice__cta" data-zh="查看美白护理 &rarr;">View Whitening &rarr;</span>
@@ -213,7 +240,7 @@
             <img class="lookbook-slice__img" src="img/tx-general.jpg" alt="Modern minimalist dental suite with taupe leather treatment chair" width="768" height="1024">
             <span class="lookbook-slice__scrim" aria-hidden="true"></span>
             <span class="lookbook-slice__content">
-              <span class="lookbook-slice__tag" data-zh="日常预防">Preventive</span>
+              <span class="lookbook-slice__tag">05 · <span data-zh="日常预防">Preventive</span></span>
               <span class="lookbook-slice__title" data-zh="洗牙、检查与微创补牙">Scaling, Check-up &amp; Fillings</span>
               <span class="lookbook-slice__desc" data-zh="轻柔超声波洁牙、儿童口腔检查及仿真树脂补牙。">Gentle ultrasonic hygiene, kids’ visits, and tooth-coloured restorations.</span>
               <span class="lookbook-slice__cta" data-zh="查看全科护理 &rarr;">View General Care &rarr;</span>
@@ -224,7 +251,7 @@
             <img class="lookbook-slice__img" src="img/tx-surgery.jpg" alt="Precision surgical instrumentation and dental mirror" width="768" height="1024">
             <span class="lookbook-slice__scrim" aria-hidden="true"></span>
             <span class="lookbook-slice__content">
-              <span class="lookbook-slice__tag" data-zh="口腔外科">Oral Surgery</span>
+              <span class="lookbook-slice__tag">06 · <span data-zh="口腔外科">Oral Surgery</span></span>
               <span class="lookbook-slice__title" data-zh="微创智慧牙拔除术">Wisdom Tooth Surgery</span>
               <span class="lookbook-slice__desc" data-zh="3D 神经定位扫描，手术过程迅速、术后恢复轻松。">3D CBCT nerve mapping for swift procedures and smooth recovery.</span>
               <span class="lookbook-slice__cta" data-zh="查看口腔外科 &rarr;">View Oral Surgery &rarr;</span>
@@ -234,36 +261,39 @@
       </div>
     </section>
 
-    <!-- 4. Digital Precision & Philosophy Showcase linking to about.html -->
+    <!-- 4. Full-Bleed Architectural Manifesto Showcase + Hairline Columns -->
     <section class="section-dark" style="padding-top: 0;">
-      <div class="container philosophy-grid">
-        <figure class="philosophy-media">
-          <img src="img/studio-digital.jpg" alt="Private digital dental consultation suite showing 3D CBCT scan planning" width="1408" height="792">
+      <div class="container">
+        <figure class="manifesto-canvas">
+          <img class="manifesto-canvas__img" src="img/studio-digital.jpg" alt="Private digital dental consultation suite showing 3D CBCT scan planning" width="1408" height="792">
+          <figcaption class="manifesto-canvas__content">
+            <h2 class="manifesto-quote" data-zh="我们看见的不只是牙齿，更是笑容背后的每一个人。">
+              Who sees not just teeth, but the person behind the smile.
+            </h2>
+            <a href="about.html" class="btn-split">
+              <span data-zh="走进诊所与 3D 设施">Inside Our Facility</span>
+              <span class="btn-split__box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+          </figcaption>
         </figure>
 
-        <div class="philosophy-body">
-          <h2 class="section-heading" data-zh="前沿数字化科技，融合温柔细致的人文关怀。">Precision technology, delivered with a gentle human touch.</h2>
-          <p class="section-intro" data-zh="来自实兆远与曼绒各地的患者信任我们，不仅因为现代化的设备，更因为每次看诊时医生清晰耐心的沟通与尊重。">
-            Patients visit us across Sitiawan, Manjung, and Seri Manjung not just for modern equipment, but for how unhurried and clear every appointment feels.
-          </p>
-
-          <ul class="pillar-list">
-            <li>
-              <h3 data-zh="院内 3D CBCT 断层扫描">In-House 3D CBCT Diagnostics</h3>
-              <p data-zh="数分钟内在诊所内完成高清三维骨量与神经成像，无需额外奔波转诊，植牙与拔智慧牙更精准安心。">High-resolution 3D bone and nerve imaging completed in minutes on site, eliminating outside referrals and guesswork before implants or wisdom tooth surgery.</p>
-            </li>
-            <li>
-              <h3 data-zh="零压迫感的可视化讲解">Zero-Rush Visual Explanations</h3>
-              <p data-zh="医生会在屏幕前与您逐一对照 X 光片与治疗方案，所有步骤与收费事前清楚说明。">Your dentist walks through your X-rays and treatment options side by side on screen so you understand every step and fee upfront.</p>
-            </li>
-            <li>
-              <h3 data-zh="WhatsApp 贴心术后追踪">WhatsApp Continuity of Care</h3>
-              <p data-zh="治疗后或带孩子检查后，团队会透过 WhatsApp 发送专属护理建议与跟进关怀，让您在家也倍感安心。">Receive clear after-care guidance and direct follow-up support via WhatsApp, especially reassuring after surgery or children’s dental visits.</p>
-            </li>
-          </ul>
-
-          <div>
-            <a href="about.html" class="btn-text-link" data-zh="了解诊所理念与 3D 设施 &rarr;">Inside Our Clinic &amp; Digital Facility &rarr;</a>
+        <div class="open-columns">
+          <div class="open-columns__col">
+            <span class="open-columns__num">01</span>
+            <h3 data-zh="院内 3D CBCT 断层扫描">In-House 3D CBCT Diagnostics</h3>
+            <p data-zh="数分钟内在诊所内完成高清三维骨量与神经成像，无需额外奔波转诊，植牙与拔智慧牙更精准安心。">High-resolution 3D bone and nerve imaging completed in minutes on site, eliminating outside referrals before implants or wisdom tooth surgery.</p>
+          </div>
+          <div class="open-columns__col">
+            <span class="open-columns__num">02</span>
+            <h3 data-zh="零压迫感的可视化讲解">Zero-Rush Visual Explanations</h3>
+            <p data-zh="医生会在屏幕前与您逐一对照 X 光片与治疗方案，所有步骤与收费事前清楚说明。">Your dentist walks through your X-rays and treatment options side by side on screen so you understand every step and fee upfront.</p>
+          </div>
+          <div class="open-columns__col">
+            <span class="open-columns__num">03</span>
+            <h3 data-zh="WhatsApp 贴心术后追踪">WhatsApp Continuity of Care</h3>
+            <p data-zh="治疗后或带孩子检查后，团队会透过 WhatsApp 发送专属护理建议与跟进关怀，让您在家也倍感安心。">Receive clear after-care guidance and direct follow-up support via WhatsApp, especially reassuring after surgery or children’s dental visits.</p>
           </div>
         </div>
       </div>
@@ -395,7 +425,7 @@
       </div>
     </section>
 
-    <!-- 6. Verified Patient Stories & Google Reviews -->
+    <!-- 6. Oversized Interactive Featured Pull-Quote Reviews Stage (Travertine Panel) -->
     <section class="travertine-band" id="reviews" style="padding-top: clamp(56px, 7vw, 96px);">
       <div class="travertine-panel">
         <div class="reviews-header">
@@ -403,142 +433,56 @@
             <h2 class="section-heading" data-zh="收获超过 1,200 位实兆远患者信赖。">Trusted by over 1,200 Sitiawan smiles.</h2>
           </div>
 
-          <div class="google-summary" aria-label="Google Rating 5.0 from 1,201 reviews">
-            <span class="google-score">5.0</span>
-            <div class="google-meta">
-              <span class="stars-row" aria-hidden="true" style="color: var(--gold-on-light);">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </span>
-              <span data-zh="1,201+ 条 Google 评价 · 98% 五星好评">1,201+ Google Reviews · 98% Five-Star</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center;">
+            <div class="google-summary" aria-label="Google Rating 5.0 from 1,201 reviews">
+              <span class="google-score">5.0</span>
+              <div class="google-meta">
+                <span class="stars-row" aria-hidden="true" style="color: var(--gold-on-light);">
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </span>
+                <span data-zh="1,201+ 条 Google 评价 · 98% 五星好评">1,201+ Google Reviews · 98% Five-Star</span>
+              </div>
+            </div>
+
+            <div class="carousel-controls">
+              <button type="button" class="circle-btn" id="rev-prev" aria-label="Previous review">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+              </button>
+              <button type="button" class="circle-btn" id="rev-next" aria-label="Next review">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+              </button>
             </div>
           </div>
         </div>
 
-        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 28px;">
-          <div class="review-tags" style="margin-bottom: 0;">
-            <span class="review-tag" data-zh="医生温柔耐心">Friendly &amp; Soft-Spoken Doctors</span>
-            <span class="review-tag" data-zh="解说详尽清晰">Clear Explanations</span>
-            <span class="review-tag" data-zh="拔智慧牙不痛">Painless Wisdom Tooth Care</span>
-            <span class="review-tag" data-zh="环境整洁舒适">Clean Clinic Environment</span>
-            <span class="review-tag" data-zh="3D CBCT 扫描顺畅">Quick 3D CBCT Scan</span>
-          </div>
-
-          <div class="carousel-controls">
-            <button type="button" class="circle-btn" id="rev-prev" aria-label="Previous reviews">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
-            </button>
-            <button type="button" class="circle-btn" id="rev-next" aria-label="Next reviews">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-            </button>
+        <div class="featured-quote-stage" aria-live="polite">
+          <p class="featured-quote__text" id="featured-quote-text">
+            “Dr. Florence is incredibly patient and friendly. She clearly explained the procedures and ensured comfort throughout. Both the filling and scaling were done with great care. The clinic environment is clean, and the overall service is professional.”
+          </p>
+          <div class="featured-quote__meta">
+            <span class="stars-row" aria-label="5 stars" style="color: var(--gold-on-light); margin-bottom: 6px;">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </span>
+            <strong id="featured-quote-author">WLTravelbook</strong>
+            <span id="featured-quote-service">Google Local Guide · Filling &amp; Scaling</span>
           </div>
         </div>
 
-        <div class="reviews-track" id="reviews-track" tabindex="0" aria-label="Patient Google reviews carousel">
-          <article class="review-card">
-            <div>
-              <div class="stars-row" aria-label="5 stars" style="margin-bottom: 14px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </div>
-              <p class="review-quote">“Dr. Florence is incredibly patient and friendly. She clearly explained the procedures and ensured comfort throughout. Both the filling and scaling were done with great care. The clinic environment is clean, and the overall service is professional.”</p>
-            </div>
-            <div class="review-author">
-              <strong>WLTravelbook</strong>
-              <span>Google Local Guide · Filling &amp; Scaling</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div>
-              <div class="stars-row" aria-label="5 stars" style="margin-bottom: 14px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </div>
-              <p class="review-quote">“Had a great experience at this clinic! The environment was clean, comfortable, and beautiful. The doctor explained everything clearly and was very helpful throughout the consultation. I also did a CBCT scan here, and the whole process was quick and smooth.”</p>
-            </div>
-            <div class="review-author">
-              <strong>ainnurrss</strong>
-              <span>Google Review · 3D CBCT &amp; Consultation</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div>
-              <div class="stars-row" aria-label="5 stars" style="margin-bottom: 14px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </div>
-              <p class="review-quote">“Very friendly and professional dentist. The dentist provided clear explanations and useful advice after the check-up with an additional WhatsApp follow-up, making me feel well-informed about my kids’ dental condition. Highly recommended!”</p>
-            </div>
-            <div class="review-author">
-              <strong>Aniq Nizan</strong>
-              <span>Google Review · Pediatric Check-up</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div>
-              <div class="stars-row" aria-label="5 stars" style="margin-bottom: 14px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </div>
-              <p class="review-quote">“Our whole family has been to Distinct Dental and had a great experience. We do customized braces here. Dr. Beh has been fantastic. Couldn’t wait to get our braces off! We are so grateful to have awesome smiles.”</p>
-            </div>
-            <div class="review-author">
-              <strong>Matt Chong</strong>
-              <span>Google Review · Customized Braces</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div>
-              <div class="stars-row" aria-label="5 stars" style="margin-bottom: 14px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </div>
-              <p class="review-quote">“The service was smooth, and painless. Dr. Husna provided an easy explanation about my teeth condition. I’m super satisfied with the service and will definitely be visiting again!”</p>
-            </div>
-            <div class="review-author">
-              <strong>Angeline Jolie</strong>
-              <span>Google Review · Dental Consultation</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div>
-              <div class="stars-row" aria-label="5 stars" style="margin-bottom: 14px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              </div>
-              <p class="review-quote">“Very nice and friendly doctor. Had my wisdom tooth extraction and aligner done. The process is very smooth and the doctor is very patient in explaining all the process in detail. Overall good experience.”</p>
-            </div>
-            <div class="review-author">
-              <strong>Cindy Lai</strong>
-              <span>Google Review · Clear Aligner &amp; Wisdom Tooth</span>
-            </div>
-          </article>
+        <div class="reviewer-index" role="tablist" aria-label="Select patient review">
+          <button type="button" class="reviewer-tab is-active" role="tab" aria-selected="true" data-review-idx="0">WLTravelbook · Scaling</button>
+          <button type="button" class="reviewer-tab" role="tab" aria-selected="false" data-review-idx="1">ainnurrss · 3D CBCT</button>
+          <button type="button" class="reviewer-tab" role="tab" aria-selected="false" data-review-idx="2">Aniq Nizan · Kids’ Care</button>
+          <button type="button" class="reviewer-tab" role="tab" aria-selected="false" data-review-idx="3">Matt Chong · Braces</button>
+          <button type="button" class="reviewer-tab" role="tab" aria-selected="false" data-review-idx="4">Angeline Jolie · Consultation</button>
+          <button type="button" class="reviewer-tab" role="tab" aria-selected="false" data-review-idx="5">Cindy Lai · Aligners</button>
         </div>
 
         <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
@@ -548,6 +492,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
             </span>
           </a>
+          <a href="new-patients.html#reviews" class="btn-text-link btn-text-link--light" data-zh="阅读全部患者评价 &rarr;">Read All Reviews &rarr;</a>
           <a href="payment-options.html" class="btn-text-link btn-text-link--light" data-zh="了解付款方式与分期计划 &rarr;">Explore Payment Options &rarr;</a>
         </div>
       </div>

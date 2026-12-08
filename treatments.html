@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Antic+Didone&family=Lato:wght@300;400;700&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="treatments">
   <div id="site-chrome-top"></div>
@@ -41,6 +41,7 @@
       </div>
     </section>
 
+    <!-- Interactive Hover-Preview Editorial Index -->
     <section class="section-dark" style="padding-top: 0;">
       <div class="container">
         <div class="filter-bar" role="group" aria-label="Filter treatments by category">
@@ -50,90 +51,76 @@
           <button type="button" class="filter-pill" data-filter-cat="general" data-zh="全科与口腔外科">General &amp; Surgery</button>
         </div>
 
-        <div class="directory-grid">
-          <article class="directory-card" data-card-cat="specialty">
-            <div class="directory-card__media">
-              <img src="img/tx-implant.jpg" alt="Digital dental implant and ceramic crown" width="768" height="1024">
-            </div>
-            <div class="directory-card__body">
-              <span class="directory-card__tag" data-zh="植牙专科">Implant Centre</span>
-              <h2 class="directory-card__title" data-zh="数字化植牙 &amp; All-on-X">Digital Implants &amp; All-on-X</h2>
-              <p class="directory-card__desc" data-zh="结合院内 3D CBCT 扫描导引的单颗植牙、多颗植牙牙桥及 All-on-X 全口固定重建。">
-                3D CBCT-planned single-tooth implants, multi-tooth implant bridges, and All-on-X full-arch restorations built for natural bite stability.
-              </p>
-              <a href="implants.html" class="btn-text-link directory-card__link" data-zh="了解植牙流程与方案 &rarr;">Explore Digital Implants &rarr;</a>
-            </div>
-          </article>
+        <div class="index-showcase">
+          <div class="index-list">
+            <a href="implants.html" class="index-row is-previewed" data-card-cat="specialty" data-preview-img="img/tx-implant.jpg">
+              <span class="index-row__num">01</span>
+              <span class="index-row__body">
+                <span class="index-row__tag" data-zh="植牙专科">Implant Centre</span>
+                <span class="index-row__title" data-zh="数字化植牙 &amp; All-on-X">Digital Implants &amp; All-on-X</span>
+                <span class="index-row__desc" data-zh="结合院内 3D CBCT 扫描导引的单颗植牙、多颗植牙牙桥及 All-on-X 全口固定重建。">3D CBCT-planned single-tooth implants, multi-tooth implant bridges, and All-on-X full-arch restorations.</span>
+              </span>
+              <span class="index-row__arrow" aria-hidden="true">&rarr;</span>
+            </a>
 
-          <article class="directory-card" data-card-cat="specialty">
-            <div class="directory-card__media">
-              <img src="img/tx-aligner.jpg" alt="Clear orthodontic aligners" width="768" height="1024">
-            </div>
-            <div class="directory-card__body">
-              <span class="directory-card__tag" data-zh="北马 No.1 矫正中心">Northern No.1 Aligner Provider</span>
-              <h2 class="directory-card__title" data-zh="隐形矫正 &amp; 定制绑牙">Clear Aligners &amp; Braces</h2>
-              <p class="directory-card__desc" data-zh="3D 数字口扫模拟矫牙变化，提供透明隐形牙套与适合青少年及成人的定制绑牙方案。">
-                Discreet removable clear aligners and customized family braces mapped with 3D digital bite previews before treatment starts.
-              </p>
-              <a href="aligners.html" class="btn-text-link directory-card__link" data-zh="了解矫正方案与 60 秒自测 &rarr;">Explore Clear Aligners &rarr;</a>
-            </div>
-          </article>
+            <a href="aligners.html" class="index-row" data-card-cat="specialty" data-preview-img="img/tx-aligner.jpg">
+              <span class="index-row__num">02</span>
+              <span class="index-row__body">
+                <span class="index-row__tag" data-zh="北马 No.1 矫正中心">Northern No.1 Aligner Provider</span>
+                <span class="index-row__title" data-zh="隐形矫正 &amp; 定制绑牙">Clear Aligners &amp; Braces</span>
+                <span class="index-row__desc" data-zh="3D 数字口扫模拟矫牙变化，提供透明隐形牙套与适合青少年及成人的定制绑牙方案。">Discreet removable clear aligners and customized family braces mapped with 3D digital bite previews.</span>
+              </span>
+              <span class="index-row__arrow" aria-hidden="true">&rarr;</span>
+            </a>
 
-          <article class="directory-card" data-card-cat="cosmetic">
-            <div class="directory-card__media">
-              <img src="img/tx-veneers.jpg" alt="Porcelain and composite veneers smile aesthetics" width="768" height="1024">
-            </div>
-            <div class="directory-card__body">
-              <span class="directory-card__tag" data-zh="微笑美学">Smile Aesthetics</span>
-              <h2 class="directory-card__title" data-zh="全瓷与复合树脂贴面">Porcelain &amp; Composite Veneers</h2>
-              <p class="directory-card__desc" data-zh="精雕齿形比例与色泽，改善前牙微缝、缺角与顽固色渍，自然衬托个人脸型气质。">
-                Custom composite and ultra-thin porcelain veneers crafted to refine tooth proportions, close small gaps, and brighten worn edges.
-              </p>
-              <a href="veneers.html" class="btn-text-link directory-card__link" data-zh="了解贴面美学方案 &rarr;">Explore Veneers &rarr;</a>
-            </div>
-          </article>
+            <a href="veneers.html" class="index-row" data-card-cat="cosmetic" data-preview-img="img/tx-veneers.jpg">
+              <span class="index-row__num">03</span>
+              <span class="index-row__body">
+                <span class="index-row__tag" data-zh="微笑美学">Smile Aesthetics</span>
+                <span class="index-row__title" data-zh="全瓷与复合树脂贴面">Porcelain &amp; Composite Veneers</span>
+                <span class="index-row__desc" data-zh="精雕齿形比例与色泽，改善前牙微缝、缺角与顽固色渍，自然衬托个人脸型气质。">Custom composite and ultra-thin porcelain veneers crafted to refine proportions and brighten worn edges.</span>
+              </span>
+              <span class="index-row__arrow" aria-hidden="true">&rarr;</span>
+            </a>
 
-          <article class="directory-card" data-card-cat="cosmetic">
-            <div class="directory-card__media">
-              <img src="img/tx-whitening.jpg" alt="Professional clinical teeth whitening" width="768" height="1024">
-            </div>
-            <div class="directory-card__body">
-              <span class="directory-card__tag" data-zh="亮白护理">Brightening</span>
-              <h2 class="directory-card__title" data-zh="专业牙齿美白">Teeth Whitening</h2>
-              <p class="directory-card__desc" data-zh="牙医监督下的低敏感诊室亮白疗程，温和提亮咖啡茶渍与日常暗沉齿色。">
-                Gentle, clinician-guided whitening designed to lift deep surface staining evenly — ideal before weddings and festive milestones.
-              </p>
-              <a href="veneers.html#whitening" class="btn-text-link directory-card__link" data-zh="了解美白护理详情 &rarr;">Explore Teeth Whitening &rarr;</a>
-            </div>
-          </article>
+            <a href="veneers.html#whitening" class="index-row" data-card-cat="cosmetic" data-preview-img="img/tx-whitening.jpg">
+              <span class="index-row__num">04</span>
+              <span class="index-row__body">
+                <span class="index-row__tag" data-zh="亮白护理">Brightening</span>
+                <span class="index-row__title" data-zh="专业牙齿美白">Teeth Whitening</span>
+                <span class="index-row__desc" data-zh="牙医监督下的低敏感诊室亮白疗程，温和提亮咖啡茶渍与日常暗沉齿色。">Gentle, clinician-guided whitening designed to lift deep surface staining evenly before milestones.</span>
+              </span>
+              <span class="index-row__arrow" aria-hidden="true">&rarr;</span>
+            </a>
 
-          <article class="directory-card" data-card-cat="general">
-            <div class="directory-card__media">
-              <img src="img/tx-general.jpg" alt="General family check-up, scaling and fillings suite" width="768" height="1024">
-            </div>
-            <div class="directory-card__body">
-              <span class="directory-card__tag" data-zh="全科与儿童护理">Preventive &amp; Family</span>
-              <h2 class="directory-card__title" data-zh="洗牙、检查与微创补牙">Scaling, Check-up &amp; Fillings</h2>
-              <p class="directory-card__desc" data-zh="轻柔超声波洁牙抛光、全面口腔体检、儿童护齿检查及自然仿真树脂补牙。">
-                Unhurried routine hygiene, tooth-coloured composite fillings, gum health reviews, and calm pediatric check-ups.
-              </p>
-              <a href="general-dentistry.html" class="btn-text-link directory-card__link" data-zh="了解全科与儿童护理 &rarr;">Explore General Dentistry &rarr;</a>
-            </div>
-          </article>
+            <a href="general-dentistry.html" class="index-row" data-card-cat="general" data-preview-img="img/tx-general.jpg">
+              <span class="index-row__num">05</span>
+              <span class="index-row__body">
+                <span class="index-row__tag" data-zh="全科与儿童护理">Preventive &amp; Family</span>
+                <span class="index-row__title" data-zh="洗牙、检查与微创补牙">Scaling, Check-up &amp; Fillings</span>
+                <span class="index-row__desc" data-zh="轻柔超声波洁牙抛光、全面口腔体检、儿童护齿检查及自然仿真树脂补牙。">Unhurried routine hygiene, tooth-coloured composite fillings, gum health reviews, and kids’ check-ups.</span>
+              </span>
+              <span class="index-row__arrow" aria-hidden="true">&rarr;</span>
+            </a>
 
-          <article class="directory-card" data-card-cat="general">
-            <div class="directory-card__media">
-              <img src="img/tx-surgery.jpg" alt="Precision dental instruments for wisdom tooth surgery" width="768" height="1024">
+            <a href="general-dentistry.html#wisdom-tooth" class="index-row" data-card-cat="general" data-preview-img="img/tx-surgery.jpg">
+              <span class="index-row__num">06</span>
+              <span class="index-row__body">
+                <span class="index-row__tag" data-zh="口腔外科">Oral Surgery</span>
+                <span class="index-row__title" data-zh="微创智慧牙拔除术">Wisdom Tooth Surgery</span>
+                <span class="index-row__desc" data-zh="术前 3D CBCT 扫描精准定位神经与牙根形态，微创拔除阻生智慧牙，恢复舒适迅速。">3D CBCT nerve mapping and calm pain-controlled extraction for impacted or painful wisdom teeth.</span>
+              </span>
+              <span class="index-row__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <aside class="index-preview-pane" aria-live="polite">
+            <img id="index-preview-img" src="img/tx-implant.jpg" alt="Selected treatment visual preview" width="768" height="1024">
+            <div class="index-preview-pane__caption">
+              <span id="index-preview-tag">Implant Centre</span>
+              <strong id="index-preview-title">Digital Implants &amp; All-on-X</strong>
             </div>
-            <div class="directory-card__body">
-              <span class="directory-card__tag" data-zh="口腔外科">Oral Surgery</span>
-              <h2 class="directory-card__title" data-zh="微创智慧牙拔除术">Wisdom Tooth Surgery</h2>
-              <p class="directory-card__desc" data-zh="术前 3D CBCT 扫描精准定位神经与牙根形态，微创拔除阻生智慧牙，恢复舒适迅速。">
-                3D CBCT nerve mapping and calm pain-controlled extraction for impacted or painful wisdom teeth with smooth recovery.
-              </p>
-              <a href="general-dentistry.html#wisdom-tooth" class="btn-text-link directory-card__link" data-zh="了解智慧牙拔除流程 &rarr;">Explore Wisdom Tooth Care &rarr;</a>
-            </div>
-          </article>
+          </aside>
         </div>
       </div>
     </section>

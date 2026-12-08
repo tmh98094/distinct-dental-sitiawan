@@ -7,6 +7,54 @@
 
   const CLINIC_WHATSAPP = '60133805850';
 
+  /* 0. Choreographed Preloader Curtain (index.html) */
+  const preloader = document.getElementById('site-preloader');
+  if (preloader) {
+    const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      preloader.classList.add('is-done');
+    } else {
+      const countEl = document.getElementById('preloader-count');
+      const fillEl = document.getElementById('preloader-fill');
+      const duration = 1150;
+      const startTime = performance.now();
+      let dismissed = false;
+
+      const finishPreloader = () => {
+        if (dismissed) return;
+        dismissed = true;
+        if (countEl) countEl.textContent = '100%';
+        if (fillEl) fillEl.style.width = '100%';
+        preloader.classList.add('is-exit');
+        document.body.classList.remove('modal-open');
+        setTimeout(() => {
+          preloader.classList.add('is-done');
+        }, 760);
+      };
+
+      document.body.classList.add('modal-open');
+
+      const tick = (now) => {
+        if (dismissed) return;
+        const elapsed = now - startTime;
+        const t = Math.min(1, elapsed / duration);
+        const eased = 1 - Math.pow(1 - t, 3);
+        const pct = Math.round(eased * 100);
+        if (countEl) countEl.textContent = String(pct).padStart(2, '0') + '%';
+        if (fillEl) fillEl.style.width = `${pct}%`;
+
+        if (t < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          setTimeout(finishPreloader, 140);
+        }
+      };
+
+      requestAnimationFrame(tick);
+      setTimeout(finishPreloader, 2400);
+    }
+  }
+
   /* 1. Universal Bilingual Engine (caches original EN text automatically) */
   const enCache = new WeakMap();
   const enPlaceholderCache = new WeakMap();
@@ -184,23 +232,68 @@
     });
   });
 
-  /* 6. Verified Reviews Carousel (Home Page) */
-  const reviewsTrack = document.getElementById('reviews-track');
+  /* 6. Interactive Featured Google Review Stage (index.html) */
+  const REVIEWS = [
+    {
+      quote: '“Dr. Florence is incredibly patient and friendly. She clearly explained the procedures and ensured comfort throughout. Both the filling and scaling were done with great care. The clinic environment is clean, and the overall service is professional.”',
+      author: 'WLTravelbook',
+      service: 'Google Local Guide · Filling & Scaling'
+    },
+    {
+      quote: '“Had a great experience at this clinic! The environment was clean, comfortable, and beautiful. The doctor explained everything clearly and was very helpful throughout the consultation. I also did a CBCT scan here, and the whole process was quick and smooth.”',
+      author: 'ainnurrss',
+      service: 'Verified Google Review · 3D CBCT & Consultation'
+    },
+    {
+      quote: '“Very friendly and professional dentist. The dentist provided clear explanations and useful advice after the check-up with an additional WhatsApp follow-up, making me feel well-informed about my kids’ dental condition. Highly recommended!”',
+      author: 'Aniq Nizan',
+      service: 'Verified Google Review · Pediatric Check-up'
+    },
+    {
+      quote: '“Our whole family has been to Distinct Dental and had a great experience. We do customized braces here. Dr. Beh has been fantastic. Couldn’t wait to get our braces off! We are so grateful to have awesome smiles.”',
+      author: 'Matt Chong',
+      service: 'Verified Google Review · Customized Braces'
+    },
+    {
+      quote: '“The service was smooth, and painless. Dr. Husna provided an easy explanation about my teeth condition. I’m super satisfied with the service and will definitely be visiting again!”',
+      author: 'Angeline Jolie',
+      service: 'Verified Google Review · Dental Consultation'
+    },
+    {
+      quote: '“Very nice and friendly doctor. Had my wisdom tooth extraction and aligner done. The process is very smooth and the doctor is very patient in explaining all the process in detail. Overall good experience.”',
+      author: 'Cindy Lai',
+      service: 'Verified Google Review · Clear Aligner & Wisdom Tooth'
+    }
+  ];
+
+  const quoteTextEl = document.getElementById('featured-quote-text');
+  const quoteAuthorEl = document.getElementById('featured-quote-author');
+  const quoteServiceEl = document.getElementById('featured-quote-service');
+  const reviewerTabs = document.querySelectorAll('[data-review-idx]');
   const revPrev = document.getElementById('rev-prev');
   const revNext = document.getElementById('rev-next');
+  let activeReview = 0;
 
-  function updateCarouselButtons() {
-    if (!reviewsTrack || !revPrev || !revNext) return;
-    revPrev.disabled = reviewsTrack.scrollLeft <= 4;
-    revNext.disabled = reviewsTrack.scrollLeft + reviewsTrack.clientWidth >= reviewsTrack.scrollWidth - 4;
+  function renderFeaturedReview(idx) {
+    if (!quoteTextEl || !REVIEWS[idx]) return;
+    activeReview = (idx + REVIEWS.length) % REVIEWS.length;
+    const item = REVIEWS[activeReview];
+    quoteTextEl.textContent = item.quote;
+    if (quoteAuthorEl) quoteAuthorEl.textContent = item.author;
+    if (quoteServiceEl) quoteServiceEl.textContent = item.service;
+    reviewerTabs.forEach((t) => {
+      const match = Number(t.getAttribute('data-review-idx')) === activeReview;
+      t.classList.toggle('is-active', match);
+      t.setAttribute('aria-selected', match ? 'true' : 'false');
+    });
   }
 
-  if (reviewsTrack) {
-    revPrev?.addEventListener('click', () => reviewsTrack.scrollBy({ left: -410, behavior: 'smooth' }));
-    revNext?.addEventListener('click', () => reviewsTrack.scrollBy({ left: 410, behavior: 'smooth' }));
-    reviewsTrack.addEventListener('scroll', updateCarouselButtons, { passive: true });
-    window.addEventListener('resize', updateCarouselButtons);
-    updateCarouselButtons();
+  if (quoteTextEl) {
+    reviewerTabs.forEach((tab) => {
+      tab.addEventListener('click', () => renderFeaturedReview(Number(tab.getAttribute('data-review-idx'))));
+    });
+    revPrev?.addEventListener('click', () => renderFeaturedReview(activeReview - 1));
+    revNext?.addEventListener('click', () => renderFeaturedReview(activeReview + 1));
   }
 
   /* 7. Accordions (Why Choose Us + FAQs across all pages) */
@@ -215,19 +308,43 @@
     });
   });
 
-  /* 8. Treatments Directory Category Filter (treatments.html) */
+  /* 8. Treatments Editorial Index Filter & Live Preview Switcher (treatments.html) */
   const filterPills = document.querySelectorAll('[data-filter-cat]');
-  const dirCards = document.querySelectorAll('[data-card-cat]');
+  const indexRows = document.querySelectorAll('.index-row[data-card-cat]');
+  const previewImg = document.getElementById('index-preview-img');
+  const previewTag = document.getElementById('index-preview-tag');
+  const previewTitle = document.getElementById('index-preview-title');
 
-  if (filterPills.length && dirCards.length) {
+  function setIndexPreview(row) {
+    if (!row || !previewImg) return;
+    const imgSrc = row.getAttribute('data-preview-img');
+    const titleEl = row.querySelector('.index-row__title');
+    const tagEl = row.querySelector('.index-row__tag');
+    if (imgSrc) previewImg.src = imgSrc;
+    if (previewTag && tagEl) previewTag.textContent = tagEl.textContent;
+    if (previewTitle && titleEl) previewTitle.textContent = titleEl.textContent;
+    indexRows.forEach((r) => r.classList.toggle('is-previewed', r === row));
+  }
+
+  if (indexRows.length) {
+    indexRows.forEach((row) => {
+      row.addEventListener('mouseenter', () => setIndexPreview(row));
+      row.addEventListener('focusin', () => setIndexPreview(row));
+    });
+  }
+
+  if (filterPills.length && indexRows.length) {
     filterPills.forEach((pill) => {
       pill.addEventListener('click', () => {
         const cat = pill.getAttribute('data-filter-cat');
         filterPills.forEach((p) => p.classList.toggle('is-active', p === pill));
-        dirCards.forEach((card) => {
-          const cardCat = card.getAttribute('data-card-cat');
-          card.hidden = !(cat === 'all' || cardCat === cat);
+        let firstVisible = null;
+        indexRows.forEach((row) => {
+          const match = cat === 'all' || row.getAttribute('data-card-cat') === cat;
+          row.hidden = !match;
+          if (match && !firstVisible) firstVisible = row;
         });
+        if (firstVisible) setIndexPreview(firstVisible);
       });
     });
   }
